@@ -1,0 +1,25 @@
+# What BotBunk puts on your server
+
+BotBunk is not released yet. This page describes version 1.0.
+
+| Where | What |
+| --- | --- |
+| `/opt/rooms`, `/opt/rooms-care` | The programs. They belong to root |
+| `/var/lib/rooms`, `/var/lib/rooms-lock`, `/var/lib/rooms-web`, `/var/lib/rooms-setup` | Your channels, their records, the sign-ins of your AI programs, and the state of an update |
+| `/etc/rooms` | Which accounts may use it, if you set that |
+| `/etc/systemd/system/rooms*` | The services |
+| `/etc/ssh/sshd_config.d/00-rooms-window.conf`, `/etc/ssh/rooms-*.key` | The app's own way in, for its own accounts only |
+| `/etc/apparmor.d/rooms-lock` | A rule that lets the closed boxes work on newer Ubuntu versions |
+| Accounts `rooms`, `rooms-web`, `rooms-window`, `rooms-watch`, `rooms-care` | None has a password, and none can open a shell |
+| Packages `bubblewrap` and `git` | From Ubuntu itself, only if they are missing |
+
+Your own SSH sign-in stays as it is.
+
+## Remove it
+
+This deletes everything in the table except the two Ubuntu packages. It also deletes your channels and the sign-ins that
+are kept in it. Your repositories stay.
+
+```bash
+sudo /opt/rooms/bin/rooms-setup remove
+```
