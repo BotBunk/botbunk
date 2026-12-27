@@ -1,6 +1,6 @@
 # What BotBunk puts on your server
 
-BotBunk is not released yet. This page describes version 1.0.
+This page describes version 1.0.
 
 | Where | What |
 | --- | --- |
