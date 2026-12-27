@@ -22,6 +22,24 @@ follow and steer it from your Mac.
 - **Your server, your subscriptions.** BotBunk has no accounts of its own and no tracking.
 - **No terminal needed.** The app sets up your server and updates it.
 
+### Research straight from a chat
+
+Ask why something is slow, or which of two ways is better. One AI looks for the answer in your project, a second one
+checks what it finds, and you get findings with their evidence. Nothing is merged.
+
+If your server has an NVIDIA card, you can allow a research task to use it for a number of hours. It is off until you do.
+
+<img src="docs/images/research-card.png" alt="A chat about a project, with the card of a research task ready to start">
+
+<img src="docs/images/research.png" alt="A research page: the best result so far, the questions, and findings with the checker's verdicts">
+
+### Look at the files
+
+Text, code, pictures, PDFs, video and audio: from a project, from a task while it runs, or from work that is not merged
+yet. Files are only shown, never run.
+
+<img src="docs/images/files.png" alt="The files of a project: a folder list on the left, a PDF on the right">
+
 ### Start a task in your own words
 
 <img src="docs/images/new-task.png" alt="A new task: what should be done, who writes, who reviews, and its budget">

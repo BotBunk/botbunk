@@ -1,6 +1,6 @@
 # What BotBunk puts on your server
 
-This page describes version 1.0.
+This page describes version 1.1.
 
 | Where | What |
 | --- | --- |
@@ -8,6 +8,7 @@ This page describes version 1.0.
 | `/var/lib/rooms`, `/var/lib/rooms-lock`, `/var/lib/rooms-web`, `/var/lib/rooms-setup` | Your channels, their records, the sign-ins of your AI programs, and the state of an update |
 | `/etc/rooms` | Which accounts may use it, if you set that |
 | `/etc/systemd/system/rooms*` | The services |
+| `/etc/systemd/system/var-lib-rooms*.mount` | Only when they are needed: the space of each channel, and the folders that you allow for work on the graphics card, shown read-only |
 | `/etc/ssh/sshd_config.d/00-rooms-window.conf`, `/etc/ssh/rooms-*.key` | The app's own way in, for its own accounts only |
 | `/etc/apparmor.d/rooms-lock` | A rule that lets the closed boxes work on newer Ubuntu versions |
 | Accounts `rooms`, `rooms-web`, `rooms-window`, `rooms-watch`, `rooms-care` | None has a password, and none can open a shell |
