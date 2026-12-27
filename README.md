@@ -1,13 +1,40 @@
+<div align="center">
+
+<img src="docs/images/icon.png" width="128" alt="">
+
 # BotBunk
 
-BotBunk is a Mac app. AI coding agents work on your repositories on your own Linux server, each in a closed box, and
-you follow and steer them from your Mac.
+**A Mac app for AI coding agents that work on your own server.**
 
-**[Download BotBunk for the Mac](../../releases/latest)**: take the file `BotBunk-1.0.0.zip`.
+<a href="https://github.com/botbunk/botbunk/releases/latest/download/BotBunk.zip"><img src="docs/images/download.png" width="240" alt="Download for Mac"></a>
+
+Free to use · Mac with Apple silicon · [All versions](../../releases)
+
+<img src="docs/images/home.png" alt="BotBunk's first page: what needs you, what is working and what is ready, over all projects">
+
+</div>
+
+Give a task to Claude, Codex or Gemini. The agent works on your code on your own Linux server, in a closed box, while you
+follow and steer it from your Mac.
+
+- **One agent writes, another reviews.** Each task has both.
+- **You see what matters:** what is working, what is waiting, and what needs you.
+- **Your server, your subscriptions.** BotBunk has no accounts of its own and no tracking.
+- **No terminal needed.** The app sets up your server and updates it.
+
+### Start a task in your own words
+
+<img src="docs/images/new-task.png" alt="A new task: what should be done, who writes, who reviews, and its budget">
+
+### See every step, and ask why
+
+<img src="docs/images/channel.png" alt="One project with its tasks, and a chat about a task that stopped">
+
+<sub>The pictures show made-up projects.</sub>
 
 ## How to install it
 
-1. Download the app, unpack it if your browser did not, and drag it to Applications.
+1. [Download BotBunk](https://github.com/botbunk/botbunk/releases/latest/download/BotBunk.zip), unpack it if your browser did not, and drag it to Applications.
 2. Open it. macOS warns you the first time, because BotBunk is not registered with Apple. Press "Done", then open System
    Settings, choose "Privacy & Security", scroll down and press "Open Anyway" next to BotBunk.
 3. Type your server's address, account and password. The app uses the password for this and does not save it.
