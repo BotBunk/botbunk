@@ -33,12 +33,20 @@ If your server has an NVIDIA card, you can allow a research task to use it for a
 
 <img src="docs/images/research.png" alt="A research page: the best result so far, the questions, and findings with the checker's verdicts">
 
+When a research stops, "Keep in the repo…" turns what it learned into a task that writes the findings into your project,
+with what did not work, so that later work can read them.
+
 ### Look at the files
 
 Text, code, pictures, PDFs, video and audio: from a project, from a task while it runs, or from work that is not merged
 yet. Files are only shown, never run.
 
 <img src="docs/images/files.png" alt="The files of a project: a folder list on the left, a PDF on the right">
+
+### Find your way in long conversations
+
+Jump between your own messages, see a list of the important moments, or search. Save a whole conversation as one readable
+file. Any text can be selected and copied.
 
 ### Start a task in your own words
 
